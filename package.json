@@ -1,0 +1,37 @@
+{
+  "name": "homebite",
+  "private": true,
+  "version": "0.1.0",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "turbo run build",
+    "dev": "turbo run dev --parallel",
+    "lint": "turbo run lint",
+    "test": "turbo run test",
+    "typecheck": "turbo run typecheck",
+    "supabase:start": "supabase start",
+    "supabase:stop": "supabase stop",
+    "supabase:db:push": "supabase db push"
+  },
+  "devDependencies": {
+    "supabase": "^2.95.5",
+    "turbo": "^2.0.12",
+    "typescript": "^5.6.2"
+  },
+  "overrides": {
+    "@xmldom/xmldom": "^0.8.13",
+    "tar": "^7.5.12",
+    "uuid": "^11.1.0",
+    "send": "^0.19.0",
+    "postcss": "^8.5.6",
+    "fast-xml-parser": "^5.3.2"
+  },
+  "packageManager": "npm@10.8.2",
+  "dependencies": {
+    "@supabase/supabase-js": "^2.105.1",
+    "pg": "^8.20.0"
+  }
+}

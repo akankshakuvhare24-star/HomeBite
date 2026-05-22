@@ -1,0 +1,9 @@
+node_modules
+.turbo
+dist
+build
+coverage
+.env
+.env.local
+.DS_Store
+supabase/.temp

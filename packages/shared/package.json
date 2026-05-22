@@ -1,0 +1,14 @@
+{
+  "name": "@homebite/shared",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "scripts": {
+    "build": "echo \"shared package is source-only\"",
+    "lint": "echo \"TODO: add shared linter\"",
+    "test": "echo \"TODO: add shared tests\"",
+    "typecheck": "tsc --noEmit"
+  }
+}

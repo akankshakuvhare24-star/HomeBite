@@ -1,0 +1,29 @@
+{
+  "name": "@homebite/mobile",
+  "private": true,
+  "version": "0.1.0",
+  "main": "expo/AppEntry.js",
+  "scripts": {
+    "dev": "expo start",
+    "android": "expo start --android",
+    "ios": "expo start --ios",
+    "web": "expo start --web",
+    "lint": "echo \"TODO: add mobile linter\"",
+    "test": "echo \"TODO: add mobile tests\"",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@homebite/shared": "*",
+    "@supabase/supabase-js": "^2.104.1",
+    "expo": "^49.0.23",
+    "expo-status-bar": "~1.12.1",
+    "react": "18.2.0",
+    "react-native": "0.74.5",
+    "vite": "8.0.10",
+    "vite-plugin-pwa": "0.19.8"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.5",
+    "typescript": "^5.6.2"
+  }
+}
